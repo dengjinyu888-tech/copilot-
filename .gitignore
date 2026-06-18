@@ -1,0 +1,17 @@
+# 依赖
+node_modules/
+# 构建产物
+frontend/dist/
+# 本地数据库（部署时由 seed 重建）
+backend/data/
+# 机密 —— 切勿提交！
+.env
+backend/.env
+frontend/.env.production
+# 杂项
+*.log
+.DS_Store
+dist/
+# 内部材料（不进部署仓库）
+*.pptx
+给ClaudeCode_*.md

@@ -1,0 +1,20 @@
+# Render 后端蓝图（连接 GitHub 仓库后，Render 可一键读取此文件创建服务）
+# 也可在 Render 控制台手动 New → Web Service，按下方字段填写
+services:
+  - type: web
+    name: cvc-backend
+    runtime: node
+    rootDir: backend
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    healthCheckPath: /health
+    envVars:
+      - key: ANTHROPIC_API_KEY
+        sync: false            # 机密：在 Render 控制台手动填公司 key
+      - key: ANTHROPIC_BASE_URL
+        value: https://api.anthropic.com   # 公司代理网关在此改
+      - key: CLAUDE_MODEL
+        value: claude-sonnet-4-6
+      - key: NODE_VERSION
+        value: "20"

@@ -1,0 +1,77 @@
+/* ========== 渠道拜访副驾 · 设计 Token v2.0 ==========
+   天弘 PPT 配色（朱砂红/白/深灰）+ 现代金融科技质感
+   所有组件统一引用，禁止散落硬编码色值 */
+
+:root {
+  /* 品牌红 */
+  --brand: #C00000;
+  --brand-bright: #E2231A;
+  --brand-deep: #A60000;
+  --brand-grad: linear-gradient(135deg, #E2231A, #A60000);
+  --brand-grad-soft: linear-gradient(135deg, #C00000, #8F0000);
+  --brand-soft: #FCEDEC;
+
+  /* 文字 */
+  --ink: #1A1D21;
+  --text-2: #5B6470;
+  --text-3: #9AA3AF;
+
+  /* 线 / 底 */
+  --line: #ECEEF1;
+  --line-2: #E2E5EA;
+  --page: #EDEFF2;
+  --card: #FFFFFF;
+
+  /* 数据可视化辅助色 */
+  --c-gold: #E0A100;
+  --c-blue: #4D9FFF;
+  --c-teal: #2DD4BF;
+  --c-slate: #64748B;
+  --c-green: #1F8B4C;
+  --c-purple: #B07CFF;
+
+  /* 低置信度黄（保留 v1 录入逻辑） */
+  --warn-text: #B45309;
+  --warn-bg: #FEF3C7;
+  --warn-border: #FCD34D;
+
+  /* 投影 */
+  --sh: 0 1px 2px rgba(16,24,40,.05), 0 6px 18px rgba(16,24,40,.05);
+  --sh2: 0 2px 6px rgba(16,24,40,.08), 0 12px 32px rgba(16,24,40,.10);
+  --sh-brand: 0 6px 18px rgba(192,0,0,.28);
+
+  /* 圆角 */
+  --r-card: 14px;
+  --r-tile: 12px;
+  --r-btn: 10px;
+  --r-pill: 999px;
+
+  /* 字体 */
+  --font: 'Microsoft YaHei', 'PingFang SC', 'Noto Sans SC', system-ui, sans-serif;
+  --font-num: 'SF Mono', 'DejaVu Sans Mono', 'Roboto Mono', ui-monospace, monospace;
+
+  /* 布局 */
+  --sidebar-w: 224px;
+  --sidebar-w-collapsed: 64px;
+  --topbar-h: 60px;
+}
+
+/* Tailwind v4 主题扩展 —— 让 bg-brand / text-ink / rounded-card 等工具类可用 */
+@theme {
+  --color-brand: #C00000;
+  --color-brand-bright: #E2231A;
+  --color-brand-deep: #A60000;
+  --color-brand-soft: #FCEDEC;
+  --color-ink: #1A1D21;
+  --color-text2: #5B6470;
+  --color-text3: #9AA3AF;
+  --color-line: #ECEEF1;
+  --color-page: #EDEFF2;
+
+  --radius-card: 14px;
+  --radius-tile: 12px;
+  --radius-btn: 10px;
+
+  --shadow-soft: 0 1px 2px rgba(16,24,40,.05), 0 6px 18px rgba(16,24,40,.05);
+  --shadow-soft2: 0 2px 6px rgba(16,24,40,.08), 0 12px 32px rgba(16,24,40,.10);
+}
